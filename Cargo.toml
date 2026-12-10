@@ -21,7 +21,7 @@ default = []
 bytes = { version = "1.11" }
 deboa = { version = "0.1.7" }
 h3 = { version = "0.0.8", default-features = false }
-h3-quinn = { version = "0.0.10", default-features = false }
+h3-quinn = { version = "0.0.12", default-features = false }
 http = "1.6.0"
 http-body-util = "0.1.5"
 hyper-body-utils = { version = "0.1.20", features = ["h3"], default-features = false }
