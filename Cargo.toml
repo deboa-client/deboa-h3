@@ -9,7 +9,7 @@ description = "H3 support for deboa"
 readme = "README.md"
 license = "MIT OR Apache-2.0"
 keywords = ["http", "networking", "client", "fetch", "rest-client"]
-rust-version = "1.85.0"
+rust-version = "1.86.0"
 
 [package.metadata.cargo-machete]
 ignored = ["deboa"]
@@ -19,9 +19,9 @@ default = []
 
 [dependencies]
 bytes = { version = "1.11" }
-deboa = { version = "0.1.7" }
-h3 = { version = "0.0.8", default-features = false }
-h3-quinn = { version = "0.0.10", default-features = false }
+deboa = { version = "0.1.8" }
+h3 = { version = "0.0.9", default-features = false }
+h3-quinn = { version = "0.0.12", default-features = false }
 http = "1.6.0"
 http-body-util = "0.1.5"
-hyper-body-utils = { version = "0.1.20", features = ["h3"], default-features = false }
+hyper-body-utils = { version = "0.1.21", features = ["h3"], default-features = false }
