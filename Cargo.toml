@@ -24,4 +24,4 @@ h3 = { version = "0.0.9", default-features = false }
 h3-quinn = { version = "0.0.12", default-features = false }
 http = "1.6.0"
 http-body-util = "0.1.5"
-hyper-body-utils = { version = "0.1.21", features = ["h3"], default-features = false }
+hyper-body-utils = { version = "0.1.22", features = ["h3"], default-features = false }
